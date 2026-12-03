@@ -5524,8 +5524,8 @@ article .entry-header .byline-date a {
 
 #gs-chart {
 	display: grid;
-	grid-template-columns: 1fr repeat(8, 6rem);
-	grid-template-rows: 1fr repeat(9, 6rem);
+	grid-template-columns: 1fr repeat(10, 6rem);
+	grid-template-rows: 1fr repeat(11, 6rem);
 	padding: 1rem 0;
 	margin-bottom: 2rem;
 	overflow-x: scroll;
@@ -5539,7 +5539,8 @@ article .entry-header .byline-date a {
 	width: 100%;
 }
 
-.gs-chart-entry.heart > a {
+.gs-chart-entry.heart > a,
+.gs-chart-entry.heart > div {
 	display: block;
 	width: 100%;
 	height: 100%;
@@ -5550,15 +5551,11 @@ article .entry-header .byline-date a {
 	display: flex;
 	align-items: center;
 	justify-items: center;
-	border-bottom: 1px solid var(--main-white);
+	border: 1px solid var(--main-white);
 }
 
-#gs-chart .gs-chart-entry.heart {
-	background-color: var(--main-background);
-}
-
-#gs-chart .gs-chart-entry.empty {
-	background-color: var(--main-background);
+#gs-chart .gs-chart-entry {
+	background-color: rgba(0,0,0,0.15);
 }
 
 .gs-chart-head {
@@ -5567,6 +5564,7 @@ article .entry-header .byline-date a {
 	display: flex;
 	justify-content: center;
 	align-items: end;
+	padding: 0.5rem;
 }
 
 .gs-chart-head:first-child {
@@ -5627,37 +5625,37 @@ article .gs-chart-level p {
 	font-style: italic;
 }
 
-.innovation-fund-society {
-	border-left: 10px solid #5c99b7;
-}
+/*.innovation-fund-society {*/
+/*	border-left: 10px solid #5c99b7;*/
+/*}*/
 
-.in-tempore-legacy-society {
-	border-left: 10px solid #e5cf48;
-}
+/*.in-tempore-legacy-society {*/
+/*	border-left: 10px solid #e5cf48;*/
+/*}*/
 
-.studio-society {
-	border-left: 10px solid #ef4a36;
-}
+/*.studio-society {*/
+/*	border-left: 10px solid #ef4a36;*/
+/*}*/
 
-.studio-society-leadership {
-	border-left: 10px solid #f19833;
-}
+/*.studio-society-leadership {*/
+/*	border-left: 10px solid #f19833;*/
+/*}*/
 
-.affinity-council {
-	border-left: 10px solid var(--accent-light-blue-1);
-}
+/*.affinity-council {*/
+/*	border-left: 10px solid var(--accent-light-blue-1);*/
+/*}*/
 
-.affinity-council-committee {
-	border-left: 10px solid var(--main-blue);
-}
+/*.affinity-council-committee {*/
+/*	border-left: 10px solid var(--main-blue);*/
+/*}*/
 
-.affinity-council-leadership {
-	border-left: 10px solid #e21d39;
-}
+/*.affinity-council-leadership {*/
+/*	border-left: 10px solid #e21d39;*/
+/*}*/
 
-.visionary-leader {
-	border-left: 10px solid var(--accent-green-1);
-}
+/*.visionary-leader {*/
+/*	border-left: 10px solid var(--accent-green-1);*/
+/*}*/
 
 article .entry-content p.gs-engagement-extra {
 	margin-bottom: 1rem;
