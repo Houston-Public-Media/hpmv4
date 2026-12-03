@@ -26,14 +26,14 @@
 		} ?>
 </section>
 <section>
-	<div class="row">
-		<div class="col-12 news-list-right most-view">
+    <div class="row">
+        <div class="col-12 news-list-right most-view">
 			<h2 class="title title-full">
 				<strong>Contact Us</strong>
 			</h2>
 			<p style="font-weight: bold; font-size: 16px;">Have a News Tip? <a href="/newstips">Tell Houston Public Media</a></p>
-		</div>
-	</div>
+        </div>
+    </div>
 </section>
 <?php
 	if ( !empty( $post ) ) {
